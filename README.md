@@ -1,5 +1,6 @@
-# 웨이퍼 파티
+# 웨이퍼 게임
 
-웨이퍼 모양 판에서 최대 4명이 함께하는 휴대폰용 보드게임. 이 저장소에는 완성된 게임 파일만 있습니다.
+완성된 게임 파일만 있는 저장소입니다.
 
-바로 하기: https://waferparty.github.io/
+- 웨이퍼 파티: https://skhynix-fangame.github.io/wafer-party/
+- 웨이퍼 드롭: https://skhynix-fangame.github.io/wafer-drop/
